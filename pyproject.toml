@@ -1,0 +1,9 @@
+[project]
+name = "rate-limited-job-queue"
+version = "0.1.0"
+description = "HTTP service for a persistent, per-client rate-limited and concurrency-limited background job queue."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
